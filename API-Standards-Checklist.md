@@ -1,5 +1,3 @@
-# API Standards Checklist
-
 ## Do
 * specify content-type header for all responses
 * specify a concur_correlation_id for all responses
